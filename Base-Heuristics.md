@@ -7,10 +7,10 @@ These following heuristics functions are a priority in development
 * Understanding of group:
   * [they them]
 * Questions: 
-  * "What" "Why" "How" "When" "Where"
+  * [What Why How When Where]
 * Greetings:
-  * "Hello" "Hi" "Hey"
+  * [Hello Hi Hey]
 * Farewells:
-  * "Bye" "GoodBye"
+  * [Bye GoodBye]
 * Punctuations:
   * [. , ! ?]

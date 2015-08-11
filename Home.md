@@ -8,8 +8,6 @@ I chose Clojure as my language of choice when designing Eliza almost purely beca
 
 I was inclined to use HyperGraphDB due to the relatively novel concepts of hypergraph in artificial intelligence. The use of meta-hyperarcs to represent schematas was something I wanted to explore. 
 
-More information can be found in the sidebar.
-
 ### How does Eliza work?
 
 Eliza can be separated into three main components. 
@@ -23,4 +21,3 @@ The core interpreter analyzes the pattern of the input string and finds relevent
 
 The base heuristics is a library of concepts and schemata that Eliza can build new atoms off of. This is the minimal knowledge base that is needed to construct novel ideas and thought processes.
 
-More information can be found in the related sidebar topics.

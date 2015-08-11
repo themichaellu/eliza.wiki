@@ -1,11 +1,19 @@
-Home
+### Basics
+* Introduction
+* Setup
 
-Clojure
+### Clojure
 * Introduction
 * HyperGraphDB InterOp 
 
-HyperGraphDB
+### HyperGraphDB
+* Introduction
 
-Memory
 
-Heuristics
+### Memory
+* Introduction
+* Concept
+* Schema
+* Meta-Schema
+
+### Heuristics

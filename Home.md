@@ -17,7 +17,7 @@ Eliza can be separated into three main components.
 * Memory
 * Base Heuristics
 
-Eliza's memory is created using two constructs formed by their corresponding hypergraph relatives: concept (node), and schema (hyperarcs). Both store Clojure macro functions as their "data" adherring to the "code is data, data is code" idea. A concept is a unit of definition and is stored in the hypergraph as a node. A schema (schemata plural) is a set of concepts or other schemas and their relationships among one another. This is stored in the graph as a hyperarc. 
+Eliza's memory is created using two constructs formed by their corresponding hypergraph relatives: concept (node), and schema (hyperarcs). Both store Clojure macro functions as their "data" adherring to the "code is data, data is code" philosophy. A concept is a unit of definition and is stored in the hypergraph as a node. A schema (schemata plural) is a set of concepts or other schemas and their relationships among one another. This is stored in the graph as a hyperarc.
 
 The core interpreter analyzes the pattern of the input string and finds relevent concepts to act as the input layer. The interpreter is also responsible for creation and deletions of concepts and schematas. It is also responsible for determining the relationships among the atoms in the hypergraph. Likewise, the core interpreter contains the algorithms for learning, understanding, and prediction which are constructed from the current state of the hypergraph database. 
 

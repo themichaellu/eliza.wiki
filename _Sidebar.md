@@ -17,3 +17,4 @@
 * Meta-Schema
 
 ### Heuristics
+* [Introduction](https://github.com/lumichael94/eliza/wiki/Heuristics)

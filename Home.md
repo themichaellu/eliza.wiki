@@ -1,1 +1,1 @@
-Welcome to the eliza wiki!
+Welcome to the Eliza wiki!

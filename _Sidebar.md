@@ -1,6 +1,8 @@
 Home
 
 Clojure
+* Introduction
+* HyperGraphDB InterOp 
 
 HyperGraphDB
 

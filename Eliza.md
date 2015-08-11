@@ -8,6 +8,7 @@ Eliza can be separated into three main components.
 * Core Interpreter
 * Memory
 * Heuristics
+
 More information can be found in the related sidebar topics.
 
 ### Why the choice in technologies?

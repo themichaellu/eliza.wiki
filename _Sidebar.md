@@ -3,15 +3,15 @@
 * Setup
 
 ### Clojure
-* Introduction
-* HyperGraphDB InterOp 
+* [Introduction](https://github.com/lumichael94/eliza/wiki/Clojure)
+* Java InterOp 
 
 ### HyperGraphDB
-* Introduction
-
+* [Introduction](https://github.com/lumichael94/eliza/wiki/HyperGraphDB)
+* HyperGraphDB InterOp
 
 ### Memory
-* Introduction
+* [Introduction](https://github.com/lumichael94/eliza/wiki/Memory)
 * Concept
 * Schema
 * Meta-Schema

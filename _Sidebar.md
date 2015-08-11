@@ -1,5 +1,5 @@
 ### Basics
-* Introduction
+* [Home](https://github.com/lumichael94/eliza/wiki)
 * Setup
 
 ### Clojure

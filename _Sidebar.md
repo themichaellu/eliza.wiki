@@ -5,6 +5,7 @@
 ### Clojure
 * [Introduction](https://github.com/lumichael94/eliza/wiki/Clojure)
 * Java InterOp 
+* [Metaprogramming](https://github.com/lumichael94/eliza/wiki/Metaprogramming)
 
 ### HyperGraphDB
 * [Introduction](https://github.com/lumichael94/eliza/wiki/HyperGraphDB)

@@ -22,9 +22,6 @@ Main
 * Core Modifier
     * Modify/Remove concepts and schemata.
 
-Algorithms
-    * Assorted algorithm libraries.
-
 Memory
 * HyperGraphDB
     * Functions for accessing HyperGraphDB.

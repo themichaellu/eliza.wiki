@@ -1,14 +1,14 @@
 Memory
 
-*Concept
-     * Map
+* Concept
+     * cmap
          * Hashmap object String -> HGHandle. Contains a few basic functions.
-     * Object
+     * model
          * Concept record object. Protocol and other concept related functions to be implemented.
-*Schema
-    * Map
+* Schema
+    * smap
         * Hashmap object HGHandle -> Target Set. Contains a few basic functions.
-    * Object
+    * model
         * Concept record object. Protocol and other concept related functions to be implemented.
 * Maintenance
     * A "sleep" process used for debugging and modification of atoms.

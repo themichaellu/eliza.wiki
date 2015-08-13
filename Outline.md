@@ -7,7 +7,7 @@ Schema
 * Object
 
 Core
-* Core Interpreter
+* Core Interpreter (Entry and Exit Point)
 * Core Constructor
 * Core Modifier
 

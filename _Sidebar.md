@@ -1,7 +1,7 @@
 ### Basics
 * [Home](https://github.com/lumichael94/eliza/wiki)
 * Setup
-* [Layout](https://github.com/lumichael94/eliza/wiki/Layout)
+* [Outline](https://github.com/lumichael94/eliza/wiki/Outline)
 
 ### Clojure
 * [Introduction](https://github.com/lumichael94/eliza/wiki/Clojure)

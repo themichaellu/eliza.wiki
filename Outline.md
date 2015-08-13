@@ -1,37 +1,33 @@
-Concept
-* Map
-    * Hashmap object String -> HGHandle. Contains a few basic functions.
-* Object
-    * Concept record object. Protocol and other concept related functions to be implemented.
-
-Schema
-* Map
-    * Hashmap object HGHandle -> Target Set. Contains a few basic functions.
-* Object
-    * Concept record object. Protocol and other concept related functions to be implemented.
-
-Algorithm
-* Assorted algorithms
+Memory
+*Concept
+    * Map
+        * Hashmap object String -> HGHandle. Contains a few basic functions.
+    * Object
+        * Concept record object. Protocol and other concept related functions to be implemented.
+*Schema
+    * Map
+        * Hashmap object HGHandle -> Target Set. Contains a few basic functions.
+    * Object
+        * Concept record object. Protocol and other concept related functions to be implemented.
+* Maintenance
+    * A "sleep" process used for debugging and modification of atoms.
 
 Main
-* Core
-    * Entry and Exit Point.
-    * REPL.
-* Core Interpreter 
+* Entry and Exit Point
+* REPL
+
+Core
+* Interpreter 
     * Interprets English input and finds corresponding atoms.
     * Executes response function.
-* Core Constructor
-    * Creates new concepts and schemata.
-* Core Modifier
-    * Modify/Remove concepts and schemata.
-
-Memory
-* HyperGraphDB
-    * Functions for accessing HyperGraphDB.
-* Maintenance
-    * A "sleep" process.
+    * Utilizes Analyst
+* Analyst
+    * Analyzes interpreted input/output according to current state.
+    * Entry point for heuristical learning
 
 Utils
+* HyperGraphDB
+    * Functions for accessing HyperGraphDB.
 * Debugging
 * Gorilla REPL _(tentative)_
 * MaryTTS

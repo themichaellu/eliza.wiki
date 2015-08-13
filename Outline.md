@@ -1,10 +1,10 @@
 Memory
 
 *Concept
-    * Map
-        * Hashmap object String -> HGHandle. Contains a few basic functions.
-    * Object
-        * Concept record object. Protocol and other concept related functions to be implemented.
+     * Map
+         * Hashmap object String -> HGHandle. Contains a few basic functions.
+     * Object
+         * Concept record object. Protocol and other concept related functions to be implemented.
 *Schema
     * Map
         * Hashmap object HGHandle -> Target Set. Contains a few basic functions.

@@ -26,6 +26,10 @@ Core
     * Analyzes interpreted input/output according to current state.
     * Entry point for heuristical learning
 
+Heuristic
+* Handler
+* Algorithms
+
 Utils
 * HyperGraphDB
     * Functions for accessing HyperGraphDB.

@@ -10,6 +10,9 @@ Schema
 * Object
     * Concept record object. Protocol and other concept related functions to be implemented.
 
+Algorithm
+* Assorted algorithms
+
 Main
 * Core
     * Entry and Exit Point.

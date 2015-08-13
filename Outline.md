@@ -23,14 +23,13 @@ Main
     * Modify/Remove concepts and schemata.
 
 Algorithms
-
-    * **In-progress**. Assorted algorithm libraries.
+    * Assorted algorithm libraries.
 
 Memory
 * HyperGraphDB
     * Functions for accessing HyperGraphDB.
 * Maintenance
-    * **In-progress**. A "sleep" process.
+    * A "sleep" process.
 
 Utils
 * Debugging

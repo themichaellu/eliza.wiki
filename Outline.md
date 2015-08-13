@@ -1,7 +1,5 @@
-Just a word of caution, this is a living document.
-
 Concept
-* Map
++Map
 * Object
 
 Schema

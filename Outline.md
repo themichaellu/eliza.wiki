@@ -6,8 +6,9 @@ Schema
 * Map
 * Object
 
-Core
-* Core Interpreter (Entry and Exit Point)
+Main
+* Core (Entry and Exit Point)
+* Core Interpreter 
 * Core Constructor
 * Core Modifier
 

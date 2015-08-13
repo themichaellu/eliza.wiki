@@ -1,5 +1,5 @@
 Concept
-+Map
++ Map
 * Object
 
 Schema
